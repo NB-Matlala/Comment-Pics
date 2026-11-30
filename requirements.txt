@@ -6,6 +6,5 @@ random2
 threaded
 aiohttp
 azure-storage-blob
-lxml[html_clean]
 pandas
 uvloop
