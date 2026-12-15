@@ -24,3 +24,4 @@
 2026-07-20: OK
 2026-08-21: OK
 2026-11-30: Trigger failed (lxml library)
+2026-12-15: Inside Extraction Failed (lxml[html_clean] was missing)
